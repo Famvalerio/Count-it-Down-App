@@ -1,0 +1,72 @@
+body {
+    background-image: url(images/BG.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100vh;
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400, 800;
+    font-style: normal;
+    text-align: center;
+}
+
+#app-name {
+    padding-top: 30px;
+    color: #1a1a1a;
+    font-weight: 800;
+    
+}
+
+.container {
+    width: 300px;
+    margin: 50px auto 0 auto;
+    padding: 30px 20px;
+    border-top: 5px solid rgb(214, 214, 214);
+    border-radius: 70px;
+    background-image: linear-gradient(white, rgb(214, 214, 214));
+    color: #050504;
+
+}
+
+
+#people-entered {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-weight: 400;
+    
+}
+
+#count-el {
+    font-size: 100px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    text-shadow: 0px 3px 1px gray;
+}
+
+button {
+    border: none;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: white;
+    font-weight: bold;
+    width: 200px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    cursor: pointer; 
+    box-shadow: 0 4px 6px black;
+}
+
+button:hover {
+    background-color: #0056b3; 
+    transform: translateY(-2px);
+    box-shadow: 0 6px 10px rgb(255, 255, 255);
+}
+#increment-btn {
+    background: #b4b4b4;
+}
+
+#save-btn {
+    background: #545454;
+}
+
